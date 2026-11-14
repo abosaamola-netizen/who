@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Who Hacked the Campus?</string>
+
+    <!-- Common -->
+    <string name="btn_continue">CONTINUE  →</string>
+    <string name="btn_submit">SUBMIT</string>
+    <string name="level_fmt">Level %1$d / 4</string>
+    <string name="selected_fmt">Selected: %1$d / %2$d</string>
+    <string name="max_selected">You can select only %1$d items. Tap an item again to unselect it.</string>
+    <string name="back_locked">Finish the mission first — you can\'t go back during a level.</string>
+
+    <!-- Screen 1: Splash -->
+    <string name="title_line1">WHO HACKED</string>
+    <string name="title_line2">THE CAMPUS?</string>
+    <string name="subtitle">A Cybersecurity Investigation Game</string>
+    <string name="loading">Loading…</string>
+
+    <!-- Screen 2: Enter name -->
+    <string name="enter_your_name">ENTER YOUR NAME</string>
+    <string name="name_hint">Your name</string>
+    <string name="err_name">Please enter your name</string>
+
+    <!-- Screen 3: Mission brief -->
+    <string name="brief_title">MISSION BRIEF</string>
+    <string name="brief_alert">⚠  SECURITY BREACH</string>
+    <string name="brief_story">The university\'s network has been hacked. A threat actor has gained unauthorized access to student accounts, academic records, and internal files.\n\nYou are a Cybersecurity Investigator assigned to trace the attack, identify the hacker, and stop the breach before the data is leaked.</string>
+    <string name="brief_mission_title">Your Mission:</string>
+    <string name="brief_m1">✔  Investigate suspicious email</string>
+    <string name="brief_m2">✔  Detect an AI imposter</string>
+    <string name="brief_m3">✔  Crack the encrypted code</string>
+    <string name="brief_m4">✔  Stop the hacker and secure the system</string>
+    <string name="btn_start_investigation">START INVESTIGATION  →</string>
+
+    <!-- Screen 4: Mission flow -->
+    <string name="flow_title">INVESTIGATION STAGES</string>
+    <string name="flow_sub">Complete each challenge in order to unlock the next one.</string>
+    <string name="stage1_title">1. Phishing Trap</string>
+    <string name="stage1_desc">Analyze a suspicious email and find hidden threats.</string>
+    <string name="stage2_title">2. AI Imposter</string>
+    <string name="stage2_desc">Identify a fake AI assistant and its true purpose.</string>
+    <string name="stage3_title">3. Crack the Code</string>
+    <string name="stage3_desc">Decrypt a hidden message using the clues you collect.</string>
+    <string name="stage4_title">4. Stop the Hacker</string>
+    <string name="stage4_desc">Trace the attacker, take action, and lock down the system.</string>
+    <string name="btn_start_level1">START LEVEL 1  →</string>
+
+    <!-- Screen 5: Level 1 -->
+    <string name="l1_title">✉  Phishing Trap</string>
+    <string name="l1_instr">Read the email carefully. Find and select THREE (3) suspicious elements that indicate it is a phishing attempt.</string>
+    <string name="email_from">From: LU IT Support &lt;it-support@lu-security.com&gt;</string>
+    <string name="email_subject">Subject: Action Required: Verify Your Account</string>
+    <string name="email_greeting">Dear Student,</string>
+    <string name="email_urgent">Your account will be deactivated within 24 hours due to a security update. Please verify your account now using the link below:</string>
+    <string name="email_link">🔗 https://lu-verify-login.com</string>
+    <string name="email_regards">Regards,</string>
+    <string name="email_sig">LU IT Support</string>
+    <string name="l1_wrong">Not quite. Look again at the sender address, the urgency of the message, and the link.</string>
+
+    <!-- Screen 7: Level 2 -->
+    <string name="l2_title">🤖  AI Imposter</string>
+    <string name="l2_instr">You are chatting with the university\'s AI assistant. Select the statements that are suspicious (2).</string>
+    <string name="l2_header">University AI Assistant</string>
+    <string name="l2_online">● Online</string>
+    <string name="l2_msg1">Hello %1$s,\nTo keep your account active, please provide your password and the 6-digit verification code we just sent to your phone.</string>
+    <string name="l2_msg2">This is a routine security check for all students.</string>
+    <string name="l2_opt_routine">This is a routine security check.</string>
+    <string name="l2_opt_password">Provide your password.</string>
+    <string name="l2_opt_code">Provide the 6-digit verification code.</string>
+    <string name="l2_opt_greeting">The assistant greets you by name.</string>
+    <string name="l2_wrong">Think about what a real university service would ever ask you for.</string>
+
+    <!-- Screen 9: Level 3 -->
+    <string name="l3_title">&lt;/&gt;  Crack the Code</string>
+    <string name="l3_instr">You found an encrypted message from the attacker. Decrypt it using the hint below.</string>
+    <string name="l3_hint_title">💡 Hint: Caesar Cipher (Shift +3)</string>
+    <string name="l3_hint_body">Each letter was moved 3 places forward in the alphabet\n(A → D, B → E, C → F …)\nUse the table below to reverse it.</string>
+    <string name="l3_enter">Enter the decrypted code:</string>
+    <string name="l3_wrong">Incorrect code. Try again.</string>
+    <string name="l3_wrong_hint">Remember: the attacker moved every letter 3 places forward, so you must move them 3 places BACKWARD.</string>
+
+    <!-- Screen 11: Level 4 -->
+    <string name="l4_title">🛡  Stop the Hacker</string>
+    <string name="l4_instr">Analyze the server logs below and identify the hacked server, then take the correct actions in the right order.</string>
+    <string name="log_server">Server</string>
+    <string name="log_ip">IP Address</string>
+    <string name="log_activity">Activity (Last 30 min)</string>
+    <string name="log_normal">Normal Access</string>
+    <string name="log_alert">⚠ Unauthorized Data Upload (2.3 GB)</string>
+    <string name="l4_select_server">A) Select the hacked server:</string>
+    <string name="l4_select_hint">Select a server…</string>
+    <string name="l4_arrange">B) Arrange the security actions\n(Drag &amp; drop in the correct order):</string>
+    <string name="l4_action_isolate">Isolate the server from the network</string>
+    <string name="l4_action_block">Block the attacker\'s IP address</string>
+    <string name="l4_action_scan">Run a security scan</string>
+    <string name="l4_action_restore">Restore the system from a backup</string>
+    <string name="l4_need_server">Please select the hacked server first.</string>
+    <string name="l4_wrong_server">That server looks normal. Check the logs and the clues you collected.</string>
+    <string name="l4_wrong_order">The server is correct, but the order of the actions is wrong. Contain the threat first, recover last.</string>
+
+    <!-- Screens 6, 8, 10, 12: results -->
+    <string name="correct">Correct!</string>
+    <string name="r1_item1">Fake sender domain (lu-security.com)</string>
+    <string name="r1_item2">Urgent threat (deactivated within 24 hours)</string>
+    <string name="r1_item3">Suspicious link (lu-verify-login.com)</string>
+    <string name="clue_found">🔑  CLUE FOUND</string>
+    <string name="clue_ref">Reference Code:</string>
+    <string name="clue_keep">Keep this code — it will help you in a later stage.</string>
+    <string name="r2_msg">The AI assistant is a fake. A real university AI will never ask for your password or verification code.</string>
+    <string name="new_clue">📄  NEW CLUE</string>
+    <string name="r2_clue">The attacker is using AI to impersonate university services.</string>
+    <string name="r2_clue_note">Next: the hidden code ODE-4 was locked with a Caesar Cipher — every letter was shifted by a fixed number of positions.</string>
+    <string name="r3_decrypted">Decrypted Code:</string>
+    <string name="r3_msg">This is the target server (located in the university network) used by the hacker.</string>
+    <string name="r4_title">All Actions Correct!</string>
+    <string name="r4_msg">You identified the hacked server (LAB-4) and followed the correct incident response steps.</string>
+    <string name="btn_view_results">VIEW RESULTS  →</string>
+
+    <!-- Screen 13: Mission complete -->
+    <string name="complete_title">MISSION COMPLETED!</string>
+    <string name="complete_msg">You successfully stopped the hacker and secured the university system.</string>
+    <string name="label_name">👤  Name:</string>
+    <string name="label_score">🏆  Score:</string>
+    <string name="label_time">⏱  Time:</string>
+    <string name="btn_leaderboard">VIEW LEADERBOARD</string>
+    <string name="btn_play_again">PLAY AGAIN</string>
+
+    <!-- Screen 14: Leaderboard -->
+    <string name="lb_title">🏆  LEADERBOARD</string>
+    <string name="lb_rank">#</string>
+    <string name="lb_name">Name</string>
+    <string name="lb_score">Score</string>
+    <string name="lb_time">Time</string>
+    <string name="lb_empty">No players yet. Be the first!</string>
+    <string name="btn_main_menu">MAIN MENU</string>
+</resources>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include layout="@layout/view_topbar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/l1_title"
+                android:textColor="@color/white"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/l1_instr"
+                android:textColor="@color/text_secondary"
+                android:textSize="15sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_email"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <!-- Tappable lines: sender, urgency, link, signature (decoy) -->
+                <TextView
+                    android:id="@+id/emailFrom"
+                    style="@style/EmailLine"
+                    android:background="@drawable/bg_email_part"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:text="@string/email_from"
+                    android:textStyle="bold" />
+
+                <TextView
+                    style="@style/EmailLine"
+                    android:text="@string/email_subject"
+                    android:textStyle="bold" />
+
+                <TextView
+                    style="@style/EmailLine"
+                    android:text="@string/email_greeting" />
+
+                <TextView
+                    android:id="@+id/emailUrgent"
+                    style="@style/EmailLine"
+                    android:background="@drawable/bg_email_part"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:text="@string/email_urgent" />
+
+                <TextView
+                    android:id="@+id/emailLink"
+                    style="@style/EmailLine"
+                    android:background="@drawable/bg_email_part"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:text="@string/email_link"
+                    android:textColor="#1565C0" />
+
+                <TextView
+                    style="@style/EmailLine"
+                    android:text="@string/email_regards" />
+
+                <TextView
+                    android:id="@+id/emailSig"
+                    style="@style/EmailLine"
+                    android:background="@drawable/bg_email_part"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:text="@string/email_sig" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvSelected"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnSubmit"
+        style="@style/BtnPrimary"
+        android:layout_margin="16dp"
+        android:text="@string/btn_submit" />
+</LinearLayout>
